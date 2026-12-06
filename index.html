@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Affordable digital planners to organise your everyday life.">
+  <title>PlanIt | Organise Your Life</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="announcement">
+    A little more organised, a little less overwhelmed ✿ Digital planners from RM2.50
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" data-page="home">
+        <span class="logo-icon">P</span>
+        Plan<span>It</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <button class="nav-link active" data-page="home">Home</button>
+        <button class="nav-link" data-page="explore">Explore</button>
+        <button class="nav-link" data-page="cart">Cart</button>
+        <button class="nav-link" data-page="checkout">Checkout</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-icon" data-page="cart" aria-label="Shopping cart">
+          ♡
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section class="page active" id="home">
+      <div class="container">
+        <section class="hero">
+          <div class="hero-content">
+            <span class="eyebrow">A softer way to stay organised</span>
+            <h1>Organise Your Life,<br>One <span>Plan</span> at a Time.</h1>
+            <p>
+              Little digital planners for your big everyday plans.
+              Make room for your goals, studies, budget and a little
+              more peace of mind.
+            </p>
+
+            <div class="hero-buttons">
+              <button class="btn btn-primary" data-page="explore">Explore Planners <span>→</span></button>
+              <button class="btn btn-outline" data-product="sample">Get Free Sample</button>
+            </div>
+
+            <div class="hero-note">
+              ✦ Instant PDF downloads &nbsp; ✦ Student-friendly prices
+            </div>
+          </div>
+
+          <div class="hero-art" aria-hidden="true">
+            <div class="planner-paper paper-back">
+              <span>MY WEEK</span>
+              <div class="paper-line"></div>
+              <div class="paper-line short"></div>
+              <div class="paper-box"></div>
+              <div class="paper-line"></div>
+              <div class="paper-line short"></div>
+            </div>
+            <div class="planner-paper paper-front">
+              <span>DAILY FOCUS</span>
+              <div class="paper-line"></div>
+              <div class="paper-box pink"></div>
+              <div class="paper-line"></div>
+              <div class="paper-line short"></div>
+              <div class="paper-box lavender"></div>
+            </div>
+            <div class="floating-star star-one">✦</div>
+            <div class="floating-star star-two">✿</div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Handpicked for you</span>
+              <h2>Our Featured Products</h2>
+              <p>Start with a planner that fits your everyday needs.</p>
+            </div>
+            <button class="text-link" data-page="explore">View all planners →</button>
+          </div>
+          <div class="product-grid" id="featuredProducts"></div>
+        </section>
+
+        <section class="benefit-grid">
+          <article class="benefit-card">
+            <div class="benefit-icon">✦</div>
+            <div>
+              <h3>Instant PDF Access</h3>
+              <p>Download your planner after checkout.</p>
+            </div>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-icon">♡</div>
+            <div>
+              <h3>Affordable Prices</h3>
+              <p>Useful planning tools from RM2.50.</p>
+            </div>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-icon">✿</div>
+            <div>
+              <h3>Plan Your Way</h3>
+              <p>Use digitally or print your pages.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="sample-banner">
+          <div>
+            <span class="eyebrow">Not sure where to start?</span>
+            <h2>Try PlanIt for free!</h2>
+            <p>Get our sample planner and discover a simpler way to organise your day.</p>
+          </div>
+          <button class="btn btn-dark" data-product="sample">Get Free Sample →</button>
+        </section>
+      </div>
+    </section>
+
+    <!-- EXPLORE -->
+    <section class="page" id="explore">
+      <div class="container page-container">
+        <div class="page-heading">
+          <span class="eyebrow">Find your flow</span>
+          <h1>Explore Our Collection</h1>
+          <p>Thoughtful and affordable planners for study, work, wellbeing and everyday life.</p>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="search-box">
+            <span>⌕</span>
+            <input type="search" id="searchInput" placeholder="Search planners..." aria-label="Search planners">
+          </div>
+
+          <div class="filter-list" id="filterList">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Daily">Daily</button>
+            <button class="filter-btn" data-category="Weekly">Weekly</button>
+            <button class="filter-btn" data-category="Student">Student</button>
+            <button class="filter-btn" data-category="Budget">Budget</button>
+            <button class="filter-btn" data-category="Wellness">Wellness</button>
+            <button class="filter-btn" data-category="Other">Other</button>
+          </div>
+        </div>
+
+        <p class="result-count" id="resultCount"></p>
+        <div class="product-grid" id="allProducts"></div>
+      </div>
+    </section>
+
+    <!-- PRODUCT DETAIL -->
+    <section class="page" id="product">
+      <div class="container page-container">
+        <button class="back-link" data-page="explore">← Back to Explore</button>
+
+        <div class="detail-layout">
+          <div class="detail-image-wrap">
+            <img id="detailImage" src="images/daily-planner-cover.png" alt="Planner preview">
+          </div>
+
+          <div class="detail-info">
+            <span class="eyebrow" id="detailCategory">Daily</span>
+            <h1 id="detailName">2027 Daily Planner</h1>
+            <div class="detail-price" id="detailPrice">RM3.50</div>
+            <p id="detailDescription"></p>
+
+            <div class="feature-box">
+              <h3>What's included</h3>
+              <ul id="detailFeatures"></ul>
+            </div>
+
+            <p class="digital-note">✦ Digital product · PDF format · Instant access</p>
+
+            <div class="detail-actions">
+              <button class="btn btn-primary" id="detailAddButton">Add to Cart</button>
+              <button class="btn btn-outline" id="detailBuyButton">Buy Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CART -->
+    <section class="page" id="cart">
+      <div class="container page-container">
+        <div class="page-heading">
+          <span class="eyebrow">Your little planning bundle</span>
+          <h1>Shopping Cart</h1>
+          <p>Review your selected planners before proceeding to checkout.</p>
+        </div>
+        <div id="cartContent"></div>
+      </div>
+    </section>
+
+    <!-- CHECKOUT -->
+    <section class="page" id="checkout">
+      <div class="container page-container">
+        <div class="page-heading">
+          <span class="eyebrow">Almost there</span>
+          <h1>Checkout</h1>
+          <p>Just a few details and your planners will be ready.</p>
+        </div>
+
+        <div class="checkout-steps">
+          <span>1. Cart</span>
+          <span class="current">2. Details</span>
+          <span>3. Confirmation</span>
+        </div>
+
+        <div id="checkoutContent"></div>
+      </div>
+    </section>
+
+    <!-- ORDER CONFIRMATION -->
+    <section class="page" id="confirmation">
+      <div class="container page-container">
+        <div id="confirmationContent"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="page" id="contact">
+      <div class="container page-container">
+        <div class="page-heading">
+          <span class="eyebrow">We would love to hear from you</span>
+          <h1>Get in Touch</h1>
+          <p>Have a question about our digital planners? Send us a message.</p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-card">
+            <h2>Let's talk!</h2>
+            <p>For product questions, download assistance or general enquiries, contact the PlanIt team.</p>
+            <div class="contact-detail"><span>✉</span><div><b>Email</b><br><span>hello@planit.example</span></div></div>
+            <div class="contact-detail"><span>⌂</span><div><b>Business</b><br><span>PlanIt Digital Planner Store</span></div></div>
+            <p class="small-note">Replace the sample contact information with your actual business details before publishing.</p>
+          </div>
+
+          <form class="form-card" id="contactForm">
+            <h2>Send us a message</h2>
+            <div class="form-field">
+              <label for="contactName">Your Name</label>
+              <input id="contactName" required placeholder="Enter your name">
+            </div>
+            <div class="form-field">
+              <label for="contactEmail">Email Address</label>
+              <input id="contactEmail" type="email" required placeholder="you@example.com">
+            </div>
+            <div class="form-field">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" rows="5" required placeholder="How can we help?"></textarea>
+            </div>
+            <button class="btn btn-primary btn-full" type="submit">Send Message</button>
+            <p class="small-note" id="contactFeedback"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#home" class="logo footer-logo" data-page="home">
+          <span class="logo-icon">P</span>Plan<span>It</span>
+        </a>
+        <p>Plan a little. Live a lot. ✿</p>
+      </div>
+      <div class="footer-links">
+        <button data-page="home">Home</button>
+        <button data-page="explore">Explore</button>
+        <button data-page="contact">Contact</button>
+        <button data-page="cart">Cart</button>
+      </div>
+      <p class="copyright">© 2026 PlanIt. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- AI CUSTOMER ASSISTANT -->
+  <button class="ai-toggle" id="aiToggle" aria-label="Open PlanIt assistant">✧</button>
+
+  <aside class="ai-panel" id="aiPanel" aria-label="PlanIt AI assistant">
+    <div class="ai-header">
+      <div>
+        <strong>✧ PlanIt Assistant</strong>
+        <span>Your little planning helper</span>
+      </div>
+      <button id="aiClose" aria-label="Close assistant">×</button>
+    </div>
+
+    <div class="ai-suggestions">
+      <button data-prompt="Which planner is best for university students?">Best for students?</button>
+      <button data-prompt="Show me budget-friendly planners">Budget planners</button>
+      <button data-prompt="Do you have a free sample?">Free sample</button>
+    </div>
+
+    <div class="ai-messages" id="aiMessages" aria-live="polite">
+      <div class="ai-message bot">
+        Hi there! 🌷 I'm your PlanIt assistant. Tell me what you want to organise and I'll help you find a planner.
+      </div>
+    </div>
+
+    <form class="ai-input" id="aiForm">
+      <input id="aiInput" type="text" placeholder="Ask me anything..." autocomplete="off" aria-label="Ask the assistant">
+      <button type="submit">Send</button>
+    </form>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
